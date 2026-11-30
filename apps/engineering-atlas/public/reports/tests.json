@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T04:21:04.537Z",
+  "generatedAt": "2026-11-30T04:33:08.198Z",
   "command": "npx vitest run --reporter=json; npm run test:e2e",
   "summary": {
-    "passed": 26,
+    "passed": 27,
     "failed": 0,
     "skipped": 3
   },
@@ -12,175 +12,181 @@
       "name": "curated scientific models orbit produces finite, checked samples",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 4.117799999999988
+      "durationMs": 4.727400000000216
     },
     {
       "name": "curated scientific models thermal produces finite, checked samples",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.8246000000000322
+      "durationMs": 0.9221000000002277
     },
     {
       "name": "curated scientific models drag produces finite, checked samples",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.7118000000000393
+      "durationMs": 0.8985999999999876
     },
     {
       "name": "curated scientific models control produces finite, checked samples",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.6644000000000005
+      "durationMs": 1.1927999999998065
     },
     {
       "name": "curated scientific models beam produces finite, checked samples",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.8108000000000857
+      "durationMs": 0.9536000000002787
     },
     {
       "name": "curated scientific models converges toward the Kepler reference as the Verlet step shrinks",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 1.3523999999999887
+      "durationMs": 1.6569000000004053
     },
     {
       "name": "curated scientific models thermal Euler error decreases with step size",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.3448000000000775
+      "durationMs": 0.4095999999999549
     },
     {
       "name": "curated scientific models control Euler error decreases with step size",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.2524999999999409
+      "durationMs": 0.4434999999998581
     },
     {
       "name": "curated scientific models obeys the quadratic drag relation",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.282100000000014
+      "durationMs": 0.41400000000021464
     },
     {
       "name": "curated scientific models matches the beam center-deflection formula and zero support displacement",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.2759999999999536
+      "durationMs": 0.36779999999998836
+    },
+    {
+      "name": "curated scientific models flags beam inputs outside the small-deflection regime",
+      "status": "passed",
+      "suite": "Vitest",
+      "durationMs": 0.41960000000017317
     },
     {
       "name": "curated scientific models rejects invalid inputs and unbounded sample requests",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.4232999999999265
+      "durationMs": 0.5047999999997046
     },
     {
       "name": "curated scientific models runs a bounded sensitivity sweep with a dimensioned metric",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 0.5843999999999596
+      "durationMs": 0.7110999999999876
     },
     {
       "name": "curated scientific models exports reproducible CSV and a stable parameter manifest hash",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 14.001600000000053
+      "durationMs": 90.68939999999975
     },
     {
       "name": "deployed Python worker executes the reviewed fixed program",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 2.2719000000000165
+      "durationMs": 2.210399999999936
     },
     {
       "name": "fixed Pyodide educational experiment matches the typed thermal RC solver without accepting visitor code",
       "status": "passed",
       "suite": "Vitest",
-      "durationMs": 1841.6323000000002
+      "durationMs": 9461.236400000002
     },
     {
       "name": "source atlas preserves IDs and opens pinned files",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 2846
+      "durationMs": 8158
     },
     {
       "name": "source atlas preserves IDs and opens pinned files",
       "status": "passed",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 2789
+      "durationMs": 6773
     },
     {
       "name": "scientific models run in workers and export reproducible results",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 2472
+      "durationMs": 6688
     },
     {
       "name": "scientific models run in workers and export reproducible results",
       "status": "passed",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 2656
+      "durationMs": 6766
     },
     {
       "name": "Smithsonian scan loads and three-part inspector reacts",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 2995
+      "durationMs": 6095
     },
     {
       "name": "Smithsonian scan loads and three-part inspector reacts",
       "status": "skipped",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 264
+      "durationMs": 3141
     },
     {
       "name": "actual CSV explorer loads observed source rows",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 1344
+      "durationMs": 3953
     },
     {
       "name": "actual CSV explorer loads observed source rows",
       "status": "passed",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 2078
+      "durationMs": 5308
     },
     {
       "name": "missing model asset shows a recoverable source-linked state",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 1121
+      "durationMs": 2301
     },
     {
       "name": "missing model asset shows a recoverable source-linked state",
       "status": "skipped",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 391
+      "durationMs": 1166
     },
     {
       "name": "fixed Pyodide experiment runs only curated thermal code",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 3635
+      "durationMs": 8852
     },
     {
       "name": "fixed Pyodide experiment runs only curated thermal code",
       "status": "skipped",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 298
+      "durationMs": 1063
     },
     {
       "name": "weekly exhibit is permanent and feed is valid",
       "status": "passed",
       "suite": "Playwright desktop-chromium",
-      "durationMs": 624
+      "durationMs": 1290
     },
     {
       "name": "weekly exhibit is permanent and feed is valid",
       "status": "passed",
       "suite": "Playwright mobile-chromium",
-      "durationMs": 807
+      "durationMs": 1658
     }
   ],
   "artifacts": {
