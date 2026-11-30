@@ -15,8 +15,10 @@ After linking the new project with an account that can create projects:
 
 ```sh
 vercel link --scope furuliellc --project furulie-engineering-atlas
-vercel deploy --scope furuliellc
+vercel deploy --scope furuliellc --environment preview --yes
 ```
+
+Specify `--environment preview` even for the first deployment: Vercel otherwise assigns a new project's first deployment to production and creates default aliases. Keep the project protected with Vercel Authentication while reviewing the preview.
 
 Wait for a ready deployment and verify `/`, `/investigations/atlas-d04`, `/missions/helios-001`, `/weekly/2026-11-29-flight-and-force`, `/feed.xml`, `/models/wright-flyer/flyer-draco.glb`, `/pyodide/pyodide.asm.wasm`, and `/api/source?repo=engineering&path=models/data/exoplanet_sample.csv`. Re-run browser flows on the preview URL, checking the 3D model, fixed Pyodide run and vtk.js beam field.
 
