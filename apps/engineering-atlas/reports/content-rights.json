@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "smithsonian": {
+    "title": "1903 Wright Flyer",
+    "rights": "CC0",
+    "record": "https://www.si.edu/object/3d/1903-wright-flyer:d8c62e5e-4ebc-11ea-b77f-2e728ce88125",
+    "glbAssetsVerified": 7
+  },
+  "sourceVisualsLinkedOnly": 351,
+  "sourceRepositories": [
+    {
+      "commit": "3ac0dab9b3cb57731282d597b0d094c379cc69bf",
+      "fullName": "Personfu/engineering",
+      "key": "atlas",
+      "repository": "engineering",
+      "url": "https://github.com/Personfu/engineering/tree/3ac0dab9b3cb57731282d597b0d094c379cc69bf"
+    },
+    {
+      "commit": "1fc11464a343852453e5828e84fd3467f64d35ca",
+      "fullName": "Personfu/CyberEngineering",
+      "key": "helios",
+      "repository": "CyberEngineering",
+      "url": "https://github.com/Personfu/CyberEngineering/tree/1fc11464a343852453e5828e84fd3467f64d35ca"
+    }
+  ],
+  "unlicensedSourceBytesCopied": 0
+}

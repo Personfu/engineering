@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "objectId": "d8c62e5e-4ebc-11ea-b77f-2e728ce88125",
+  "title": "1903 Wright Flyer",
+  "classification": "museum-object-scan",
+  "notManufacturingCad": true,
+  "sourceRecord": "https://www.si.edu/object/3d/1903-wright-flyer:d8c62e5e-4ebc-11ea-b77f-2e728ce88125",
+  "sourceScene": "https://3d-api.si.edu/content/document/3d_package:d8c62e5e-4ebc-11ea-b77f-2e728ce88125/document.json",
+  "credit": "Smithsonian Institution, National Air and Space Museum; object deposited by the Estate of Orville Wright",
+  "rights": "CC0",
+  "physicalDimensionsMeters": {
+    "wingspan": 12.3,
+    "length": 6.4,
+    "height": 2.8
+  },
+  "sceneUnits": "cm",
+  "notes": [
+    "The Smithsonian scene identifies units as centimeters. The component GLBs retain that scene scale; multiply component and annotation coordinates by 0.01 for meters.",
+    "The single-mesh Draco overview has a width of about 12.29 model units, consistent with the Smithsonian's published 12.3 m wingspan. It is for whole-object preview, not component explode.",
+    "The Smithsonian source scene's declared byteSize differs from downloaded bytes for several derivatives. The byte counts and hashes below describe the downloaded files."
+  ],
+  "overview": {
+    "path": "/models/wright-flyer/flyer-draco.glb",
+    "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/1903WrightFlyer-100k-2048_std_draco.glb",
+    "bytes": 630156,
+    "sha256": "eacaea3ffefa99951b637062043c4b62c7d9438ce5b77870e166e073b5607cfc",
+    "encoding": "KHR_draco_mesh_compression",
+    "scaleToMeters": 1
+  },
+  "components": [
+    {
+      "id": "engine",
+      "name": "Engine",
+      "scaleToMeters": 0.01,
+      "low": {
+        "path": "/models/wright-flyer/engine-low.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_engine_mesh-53k-1024-low.glb",
+        "bytes": 7250956,
+        "sha256": "09c98b8ec88cf363b381739bd57fdb36b87340612daef79d15638b5404f1ae55"
+      },
+      "thumb": {
+        "path": "/models/wright-flyer/engine-thumb.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_engine_mesh-20k-512-thumb.glb",
+        "bytes": 2395628,
+        "sha256": "6d135bbdadb70425b0f78017f55405cebd968fa4549366aa191d773936efc0b0"
+      }
+    },
+    {
+      "id": "filler",
+      "name": "Filler",
+      "scaleToMeters": 0.01,
+      "low": {
+        "path": "/models/wright-flyer/filler-low.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_filler_mesh-48k-1024-low.glb",
+        "bytes": 5759068,
+        "sha256": "ed9445fcf4e8f3e07c130be856cc6395b23a104a7caddc665df97d4621ae602f"
+      },
+      "thumb": {
+        "path": "/models/wright-flyer/filler-thumb.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_filler_mesh-20k-512-thumb.glb",
+        "bytes": 199836,
+        "sha256": "c2a77c27b5f9afeb26d1c33fcc707218c41d982dbb895b4f3a34ec692f41b7c9",
+        "encoding": "KHR_draco_mesh_compression"
+      }
+    },
+    {
+      "id": "wings",
+      "name": "Wings",
+      "scaleToMeters": 0.01,
+      "low": {
+        "path": "/models/wright-flyer/wings-low.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_wings_mesh-49k-1024-low.glb",
+        "bytes": 8587016,
+        "sha256": "1d1aa8766733d73b0b0d2807d78bf86c4ae85f6d9c599dc9ba0c29b7e29c46b4"
+      },
+      "thumb": {
+        "path": "/models/wright-flyer/wings-thumb.glb",
+        "sourceUrl": "https://cdn.3d-api.si.edu/d8c62e5e-4ebc-11ea-b77f-2e728ce88125/wright_flyer_wings_mesh-20k-512-thumb.glb",
+        "bytes": 2423252,
+        "sha256": "2c645fef86b1b36d8f3641266461128247fa1b29f3818afb25c5bebf978b9852"
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "id": "cwbYcZleFsdL",
+      "component": "engine",
+      "title": "Engine",
+      "description": "The 12 horsepower, four-cylinder gasoline engine of the Wright Flyer.",
+      "positionCm": [-40.3678868, -8.6396178, -12.6260955]
+    },
+    {
+      "id": "XAK1nDaiR4oL",
+      "component": "filler",
+      "title": "Propeller Hub and Securing Nut",
+      "description": "Smithsonian annotation; no explanatory text in the source scene.",
+      "positionCm": [170.7314585, 53.983944, -191.6802013]
+    },
+    {
+      "id": "TvdmAbTxm5WC",
+      "component": "filler",
+      "title": "Wing-Warping Linkage",
+      "description": "The cable and pulley that actuates the wing-warping.",
+      "positionCm": [-219.2692614, -43.0687403, -85.4694759]
+    },
+    {
+      "id": "jPgHeGwj3wAJ",
+      "component": "wings",
+      "title": "Landing Skids",
+      "description": "Wheels being impractical on the sand, the Wright Flyer landed on skids, which also supported the forward elevator structure.",
+      "positionCm": [88.8731118, -92.9664156, 192.0683159]
+    },
+    {
+      "id": "5cf864oXjpUL",
+      "component": "wings",
+      "title": "Bracing Wings",
+      "description": "Steel wires brace the biplane wing structure and operate the wing-warping lateral control system via an arrangement of pulleys.",
+      "positionCm": [260.1833141, -45.1820852, 32.8791592]
+    },
+    {
+      "id": "RErJQELjB4cr",
+      "component": "wings",
+      "title": "Spars and Wingtips",
+      "description": "There are two spruce spars in each wing panel.",
+      "positionCm": [-260.7613966, 140.5525867, 34.667706]
+    }
+  ]
+}

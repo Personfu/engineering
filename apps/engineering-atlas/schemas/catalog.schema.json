@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:furulie:engineering-atlas:catalog:v1",
+  "title": "Engineering Atlas source catalog v1",
+  "type": "object",
+  "required": ["schemaVersion", "generatedFrom", "investigations", "missions", "frontier", "datasets", "graph", "integrity"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "enum": [1] },
+    "generatedFrom": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/sourceCommit" } },
+    "investigations": { "type": "array", "minItems": 117, "maxItems": 117, "items": { "$ref": "#/$defs/record" } },
+    "missions": { "type": "array", "minItems": 150, "maxItems": 150, "items": { "$ref": "#/$defs/record" } },
+    "frontier": { "type": "array", "items": { "$ref": "#/$defs/frontier" } },
+    "datasets": { "type": "array", "items": { "$ref": "#/$defs/dataset" } },
+    "graph": { "$ref": "#/$defs/graph" },
+    "integrity": { "$ref": "#/$defs/integrity" }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sourceCommit": {
+      "type": "object",
+      "required": ["key", "repository", "fullName", "commit", "url"],
+      "properties": {
+        "key": { "type": "string", "enum": ["atlas", "helios"] },
+        "repository": { "type": "string", "enum": ["engineering", "CyberEngineering"] },
+        "fullName": { "type": "string", "pattern": "^Personfu/" },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "url": { "type": "string", "pattern": "^https://github\\.com/Personfu/" }
+      },
+      "additionalProperties": false
+    },
+    "sourceRef": {
+      "type": "object",
+      "required": ["repository", "commit", "path", "url"],
+      "properties": {
+        "repository": { "type": "string", "enum": ["engineering", "CyberEngineering"] },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "path": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https://github\\.com/Personfu/" }
+      },
+      "additionalProperties": false
+    },
+    "fileRef": {
+      "type": "object",
+      "required": ["repository", "path", "kind", "bytes", "sha256", "url", "rawUrl", "rights"],
+      "properties": {
+        "repository": { "type": "string", "enum": ["engineering", "CyberEngineering"] },
+        "path": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "minLength": 1 },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "url": { "type": "string", "pattern": "^https://github\\.com/Personfu/" },
+        "rawUrl": { "type": "string", "pattern": "^https://raw\\.githubusercontent\\.com/Personfu/" },
+        "rights": { "type": "string", "enum": ["link-only-unverified"] }
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": ["id", "slug", "title", "originalTitle", "summary", "question", "hypothesis", "disciplineKey", "discipline", "status", "evidence", "source", "files", "assets", "rights"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^([A-I][0-9]{2}|[0-9]{3})$" },
+        "slug": { "type": "string", "pattern": "^(atlas-[a-i][0-9]{2}|helios-[0-9]{3})$" },
+        "title": { "type": "string", "minLength": 1 },
+        "originalTitle": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "question": { "type": "string" },
+        "hypothesis": { "type": "string" },
+        "disciplineKey": { "type": "string", "minLength": 1 },
+        "discipline": { "type": "string", "minLength": 1 },
+        "status": { "type": "string", "enum": ["proposed"] },
+        "evidence": { "type": "string", "enum": ["PROPOSED"] },
+        "source": { "$ref": "#/$defs/sourceRef" },
+        "proposal": { "type": "string", "pattern": "^https://github\\.com/Personfu/" },
+        "files": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/fileRef" } },
+        "assets": { "type": "array", "items": { "$ref": "#/$defs/fileRef" } },
+        "rights": { "type": "string", "enum": ["link-only-unverified"] }
+      },
+      "additionalProperties": false
+    },
+    "frontier": {
+      "type": "object",
+      "required": ["id", "status", "source"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^1[5-7][0-9]$|^180$" },
+        "status": { "type": "string", "enum": ["separate-frontier"] },
+        "source": { "$ref": "#/$defs/fileRef" }
+      },
+      "additionalProperties": false
+    },
+    "column": {
+      "type": "object",
+      "required": ["name", "unit", "sourceSchema", "type", "missing", "missingFraction", "numeric", "nonempty"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "unit": { "type": "string" },
+        "sourceSchema": { "type": "string" },
+        "type": { "type": "string", "enum": ["number", "string", "mixed-or-unknown"] },
+        "missing": { "type": "integer", "minimum": 0 },
+        "missingFraction": { "type": "number", "minimum": 0 },
+        "numeric": { "type": "integer", "minimum": 0 },
+        "nonempty": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "dataset": {
+      "type": "object",
+      "required": ["id", "repository", "name", "source", "sidecar", "rows", "columns", "evidence", "description", "rights"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "repository": { "type": "string", "enum": ["engineering", "CyberEngineering"] },
+        "name": { "type": "string", "minLength": 1 },
+        "source": { "$ref": "#/$defs/fileRef" },
+        "sidecar": { "type": ["object", "null"] },
+        "rows": { "type": "integer", "minimum": 0 },
+        "columns": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/column" } },
+        "evidence": { "type": "string", "enum": ["PROPOSED", "SYNTHETIC", "OBSERVED", "SOURCE"] },
+        "description": { "type": "string" },
+        "rights": { "type": "string", "enum": ["link-only-unverified"] }
+      },
+      "additionalProperties": false
+    },
+    "graph": {
+      "type": "object",
+      "required": ["nodes", "edges"],
+      "properties": {
+        "nodes": { "type": "array", "items": { "$ref": "#/$defs/node" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/edge" } }
+      },
+      "additionalProperties": false
+    },
+    "node": {
+      "type": "object",
+      "required": ["id", "kind", "label", "evidence"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string", "enum": ["investigation", "mission", "discipline"] },
+        "label": { "type": "string" },
+        "evidence": { "type": "string", "enum": ["PROPOSED", "SOURCE"] }
+      },
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "required": ["source", "target", "kind", "basis"],
+      "properties": {
+        "source": { "type": "string" },
+        "target": { "type": "string" },
+        "kind": { "type": "string", "enum": ["source-reading-connection", "discipline-membership"] },
+        "basis": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["investigations", "missions", "frontier", "datasets", "visualAssets", "brokenRelativeLinks"],
+      "properties": {
+        "investigations": { "type": "integer", "enum": [117] },
+        "missions": { "type": "integer", "enum": [150] },
+        "frontier": { "type": "integer", "minimum": 0 },
+        "datasets": { "type": "integer", "minimum": 0 },
+        "visualAssets": { "type": "integer", "minimum": 0 },
+        "brokenRelativeLinks": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

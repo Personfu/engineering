@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:furulie:engineering-atlas:assets:v1",
+  "title": "Engineering Atlas source asset manifest v1",
+  "type": "object",
+  "required": ["schemaVersion", "generatedFrom", "assets", "redistributionPolicy"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "enum": [1] },
+    "generatedFrom": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "object" } },
+    "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" } },
+    "redistributionPolicy": { "type": "string", "enum": ["link-only-unverified"] }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "required": ["repository", "path", "kind", "bytes", "sha256", "url", "rawUrl", "rights"],
+      "properties": {
+        "repository": { "type": "string", "enum": ["engineering", "CyberEngineering"] },
+        "path": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "enum": ["visual"] },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "url": { "type": "string", "pattern": "^https://github\\.com/Personfu/" },
+        "rawUrl": { "type": "string", "pattern": "^https://raw\\.githubusercontent\\.com/Personfu/" },
+        "rights": { "type": "string", "enum": ["link-only-unverified"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}

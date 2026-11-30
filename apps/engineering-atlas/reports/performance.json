@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "environment": "local production build, Chrome 1440x900, headless",
+  "status": 200,
+  "metrics": {
+    "navigationMs": 166,
+    "firstContentfulPaintMs": 920,
+    "initialJsBytes": 658580,
+    "initialCssBytes": 12001,
+    "lazyPythonLoaded": false,
+    "lazyModelLoaded": false,
+    "atlasFps": 154,
+    "overviewModelBytes": 630156
+  },
+  "budgets": {
+    "firstContentfulPaintMs": 2000,
+    "initialJsBytes": 1500000,
+    "overviewModelBytes": 1000000,
+    "minimumAtlasFps": 30
+  },
+  "passed": true
+}

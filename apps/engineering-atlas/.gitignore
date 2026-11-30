@@ -1,0 +1,12 @@
+node_modules/
+.next/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+.vercel/
+public/models/wright-flyer/*.glb
+public/pyodide/
+public/decoders/
+src/data/generated/*.json
+!src/data/generated/packed-manifest.json

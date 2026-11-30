@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "key": "atlas",
+      "repository": "Personfu/engineering",
+      "commit": "3ac0dab9b3cb57731282d597b0d094c379cc69bf",
+      "expectedRecords": 117
+    },
+    {
+      "key": "helios",
+      "repository": "Personfu/CyberEngineering",
+      "commit": "1fc11464a343852453e5828e84fd3467f64d35ca",
+      "expectedRecords": 150
+    }
+  ]
+}

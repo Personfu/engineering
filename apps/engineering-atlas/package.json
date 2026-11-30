@@ -1,0 +1,46 @@
+{
+  "name": "engineering-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node tools/copy-runtime.mjs",
+    "dev": "next dev",
+    "prebuild": "node tools/prepare-assets.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:licenses": "node tools/check-licenses.mjs",
+    "check:rights": "node tools/check-content-rights.mjs",
+    "reports:tests": "node tools/write-test-report.mjs",
+    "ingest": "python tools/ingest/build.py",
+    "check:content": "python tools/ingest/build.py --check"
+  },
+  "dependencies": {
+    "@kitware/vtk.js": "38.1.0",
+    "@monaco-editor/react": "4.7.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "katex": "0.19.1",
+    "lucide-react": "1.84.0",
+    "next": "16.4.6",
+    "pyodide": "314.0.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/katex": "0.16.8",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.12"
+  }
+}

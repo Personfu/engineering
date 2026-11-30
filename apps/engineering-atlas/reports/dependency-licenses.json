@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "installedPackages": 307,
+  "optionalPlatformPackagesAbsent": 76,
+  "counts": {
+    "(MIT AND Zlib)": 1,
+    "(MPL-2.0 OR Apache-2.0)": 1,
+    "(WTFPL OR MIT)": 1,
+    "0BSD": 1,
+    "Apache-2.0": 15,
+    "Apache-2.0 AND LGPL-3.0-or-later": 1,
+    "Apache-2.0 AND LGPL-3.0-or-later AND MIT": 1,
+    "BSD-3-Clause": 6,
+    "CC-BY-4.0": 1,
+    "ISC": 25,
+    "MIT": 248,
+    "MPL-2.0": 3,
+    "Python-2.0": 1,
+    "UNDECLARED": 2
+  },
+  "review": [
+    {
+      "name": "@img/sharp-wasm32",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT"
+    },
+    {
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later"
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0"
+    },
+    {
+      "name": "caniuse-lite",
+      "version": "1.0.30001829",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "dompurify",
+      "version": "3.4.17",
+      "license": "(MPL-2.0 OR Apache-2.0)"
+    },
+    {
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "pyodide",
+      "version": "314.0.8",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "rechoir",
+      "version": "0.6.2",
+      "license": "UNDECLARED"
+    },
+    {
+      "name": "webgl-constants",
+      "version": "1.1.1",
+      "license": "UNDECLARED"
+    }
+  ],
+  "blocked": []
+}

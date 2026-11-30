@@ -1,0 +1,17 @@
+import { chromium } from "@playwright/test";
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+const page = await browser.newPage();
+page.on("console", (message) => console.log("console", message.type(), message.text()));
+page.on("pageerror", (error) => console.log("pageerror", error.message));
+page.on("worker", (worker) => console.log("worker", worker.url()));
+page.on("request", (request) => { if (request.url().includes("pyodide") || request.url().includes("python")) console.log("request", request.url()); });
+page.on("requestfailed", (request) => console.log("failed", request.url(), request.failure()?.errorText));
+page.on("response", (response) => { if (response.status() >= 400 || response.url().includes("pyodide")) console.log("response", response.status(), response.url()); });
+await page.goto("http://localhost:3000/");
+await page.getByRole("button", { name: /Scientific cockpit/ }).first().click();
+await page.getByRole("button", { name: "Thermal RC response" }).click();
+await page.getByRole("button", { name: "Run fixed Python example" }).click();
+await page.waitForTimeout(18000);
+console.log("python", await page.locator(".science-python").innerText());
+console.log("error", await page.locator(".science-error").allTextContents());
+await browser.close();
