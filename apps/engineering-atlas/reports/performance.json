@@ -3,9 +3,9 @@
   "environment": "local production build, Chrome 1440x900, headless",
   "status": 200,
   "metrics": {
-    "navigationMs": 166,
-    "firstContentfulPaintMs": 920,
-    "initialJsBytes": 658580,
+    "navigationMs": 283,
+    "firstContentfulPaintMs": 936,
+    "initialJsBytes": 658582,
     "initialCssBytes": 12001,
     "lazyPythonLoaded": false,
     "lazyModelLoaded": false,
